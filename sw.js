@@ -1,6 +1,6 @@
 // sw.js - Service Worker per Family OS
 // Aggiornando questo CACHE_NAME (es. v2, v3), forziamo il browser a scaricare i nuovi file cache-first, ma useremo Network-First per HTML/JS
-const CACHE_NAME = 'family-os-v3';
+const CACHE_NAME = 'family-os-v4';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',

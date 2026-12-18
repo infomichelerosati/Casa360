@@ -68,6 +68,9 @@ window.logoutUser = async function () {
         if (error) {
             console.error("Errore Logout:", error);
         } else {
+            Object.keys(localStorage).forEach(k => {
+                if (k.startsWith('family_id_')) localStorage.removeItem(k);
+            });
             console.log("Logout effettuato.");
             if (typeof renderApp === 'function') {
                 renderApp(null); // Forza il ritorno alla schermata di login
